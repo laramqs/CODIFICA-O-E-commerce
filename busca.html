@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca - Lunéa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-grid">
+                <div class="logo">
+  <img src="Lunéa (2).png" alt="Lunéa Logo">
+                </div>
+                <nav class="nav">
+                    <a href="index.html">Home</a>
+                    <a href="quem-somos.html">Quem Somos</a>
+                    <a href="produtos.html">Produtos</a>
+                    <a href="busca.html">Busca</a>
+                    <a href="contato.html">Contato</a>
+                    <a href="cadastro.html">Cadastro</a>
+                    <a href="pedidos.html">Pedidos</a>
+                </nav>
+                <div class="search-cart">
+                    <input type="text" placeholder="Buscar...">
+                    <a href="pedidos.html">🛒</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <div class="container">
+                <h1>Buscar Produtos</h1>
+                <form class="search-form">
+                    <input type="text" placeholder="Digite o nome do produto..." required>
+                    <button type="submit" class="btn btn-primary">Buscar</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="search-results">
+            <div class="container">
+                <h2>Resultados da Busca</h2>
+                <p class="results-info">Mostrando resultados para: <strong>"Sérum"</strong></p>
+
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="mathilde-langevin-FDRaYqiTY1k-unsplash.jpg" alt="Sérum Revitalizante">
+                        <h3>Sérum Revitalizante</h3>
+                        <p class="price">R$ 89,90</p>
+                        <a href="produto.html" class="btn btn-small">Ver Detalhes</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="birgith-roosipuu-W71jxsXrwyQ-unsplash (1).jpg" alt="Sérum Noturno">
+                        <h3>Sérum Noturno</h3>
+                        <p class="price">R$ 99,90</p>
+                        <a href="produto.html" class="btn btn-small">Ver Detalhes</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="sanket-khatua--bRyA4PRPKg-unsplash.jpg" alt="Sérum Vitamina C">
+                        <h3>Sérum Vitamina C</h3>
+                        <p class="price">R$ 119,90</p>
+                        <a href="produto.html" class="btn btn-small">Ver Detalhes</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="content-pixie-WdJ4WnLxyDs-unsplash.jpg" alt="Sérum Hidratante">
+                        <h3>Sérum Hidratante</h3>
+                        <p class="price">R$ 94,90</p>
+                        <a href="produto.html" class="btn btn-small">Ver Detalhes</a>
+                    </div>
+                </div>
+
+                <div class="view-all">
+                    <a href="produtos.html" class="btn btn-primary">Ver Todos os Produtos</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Lunéa</h4>
+                    <p>Cuidado com a pele que respeita sua natureza. Produtos premium para uma beleza autêntica.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="quem-somos.html">Quem Somos</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Atendimento</h4>
+                    <ul>
+                        <li>📞 (11) 9999-9999</li>
+                        <li>✉️ contato@lunea.com</li>
+                        <li>📍 São Paulo, SP</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Receba dicas e ofertas exclusivas.</p>
+                    <form>
+                        <input type="email" placeholder="Seu email" required>
+                        <button type="submit" class="btn btn-small">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lunéa. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .search-section {
+            padding: 64px 0;
+            background: linear-gradient(135deg, rgba(212, 165, 165, 0.1) 0%, rgba(107, 76, 122, 0.1) 100%);
+        }
+
+        .search-section h1 {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .search-form {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 12px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .search-form input {
+            padding: 12px 16px;
+            border: 2px solid var(--primary);
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .search-results {
+            padding: 64px 0;
+        }
+
+        .search-results h2 {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .results-info {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 48px;
+        }
+
+        .view-all {
+            text-align: center;
+            margin-top: 48px;
+        }
+
+        @media (max-width: 768px) {
+            .search-form {
+                grid-template-columns: 1fr;
+            }
+
+            .search-form button {
+                width: 100%;
+            }
+        }
+    </style>
+</body>
+</html>

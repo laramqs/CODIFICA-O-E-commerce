@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos - Lunéa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-grid">
+                <div class="logo">
+                    <img src="Lunéa (2).png" alt="Lunéa Logo">
+                </div>
+                <nav class="nav">
+                    <a href="index.html">Home</a>
+                    <a href="quem-somos.html">Quem Somos</a>
+                    <a href="produtos.html">Produtos</a>
+                    <a href="busca.html">Busca</a>
+                    <a href="contato.html">Contato</a>
+                    <a href="cadastro.html">Cadastro</a>
+                    <a href="pedidos.html">Pedidos</a>
+                </nav>
+                <div class="search-cart">
+                    <input type="text" placeholder="Buscar...">
+                    <a href="pedidos.html">🛒</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+     
+        <section class="page-header">
+            <div class="container">
+                <h1>Meus Pedidos</h1>
+                <p>Visualize e gerencie seus pedidos e carrinho de compras.</p>
+            </div>
+        </section>
+
+     
+        <section class="cart-section">
+            <div class="container">
+                <div class="cart-layout">
+              
+                    <div class="cart-items">
+                        <h2>Carrinho de Compras</h2>
+                        
+                        <div class="cart-item">
+                            <div class="item-image">
+                                <img src="mathilde-langevin-FDRaYqiTY1k-unsplash.jpg" alt="Sérum Revitalizante">
+                            </div>
+                            <div class="item-details">
+                                <h3>Sérum Revitalizante</h3>
+                                <p class="item-sku">SKU: SERUM-001</p>
+                                <p class="item-price">R$ 89,90</p>
+                            </div>
+                            <div class="item-quantity">
+                                <label>Qtd:</label>
+                                <input type="number" value="1" min="1">
+                            </div>
+                            <div class="item-total">
+                                <p class="total-price">R$ 89,90</p>
+                                <button class="remove-btn">Remover</button>
+                            </div>
+                        </div>
+
+                        <div class="cart-item">
+                            <div class="item-image">
+                                <img src="StockSnap_WKY5NXTZDU.jpg" alt="Creme Hidratante">
+                            </div>
+                            <div class="item-details">
+                                <h3>Creme Hidratante</h3>
+                                <p class="item-sku">SKU: CREAM-001</p>
+                                <p class="item-price">R$ 129,90</p>
+                            </div>
+                            <div class="item-quantity">
+                                <label>Qtd:</label>
+                                <input type="number" value="1" min="1">
+                            </div>
+                            <div class="item-total">
+                                <p class="total-price">R$ 129,90</p>
+                                <button class="remove-btn">Remover</button>
+                            </div>
+                        </div>
+
+                        <div class="cart-item">
+                            <div class="item-image">
+                                <img src="nataliya-melnychuk-I-6Ap7JXHq8-unsplash.jpg" alt="Máscara Facial">
+                            </div>
+                            <div class="item-details">
+                                <h3>Máscara Facial</h3>
+                                <p class="item-sku">SKU: MASK-001</p>
+                                <p class="item-price">R$ 79,90</p>
+                            </div>
+                            <div class="item-quantity">
+                                <label>Qtd:</label>
+                                <input type="number" value="1" min="1">
+                            </div>
+                            <div class="item-total">
+                                <p class="total-price">R$ 79,90</p>
+                                <button class="remove-btn">Remover</button>
+                            </div>
+                        </div>
+
+                        <div class="continue-shopping">
+                            <a href="produtos.html" class="btn btn-secondary">Continuar Comprando</a>
+                        </div>
+                    </div>
+
+           
+                    <div class="cart-summary">
+                        <h2>Resumo do Pedido</h2>
+                        
+                        <div class="summary-item">
+                            <span>Subtotal:</span>
+                            <span>R$ 299,70</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Frete:</span>
+                            <span>Grátis</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Desconto:</span>
+                            <span>-R$ 0,00</span>
+                        </div>
+
+                        <div class="coupon-section">
+                            <h3>Cupom de Desconto</h3>
+                            <form class="coupon-form">
+                                <input type="text" placeholder="Digite seu cupom">
+                                <button type="submit" class="btn btn-small">Aplicar</button>
+                            </form>
+                            <p class="coupon-hint">Cupom disponível: LUNEA15 (15% OFF)</p>
+                        </div>
+
+                        <div class="summary-total">
+                            <span>Total:</span>
+                            <span>R$ 299,70</span>
+                        </div>
+
+                        <button class="btn btn-primary checkout-btn">Finalizar Compra</button>
+
+                        <div class="payment-methods">
+                            <h3>Formas de Pagamento</h3>
+                            <div class="methods-grid">
+                                <div class="method">💳 Cartão</div>
+                                <div class="method">🏦 Pix</div>
+                                <div class="method">📱 Boleto</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-history">
+            <div class="container">
+                <h2>Histórico de Pedidos</h2>
+                <div class="orders-grid">
+                    <div class="order-card">
+                        <div class="order-header">
+                            <span class="order-number">Pedido #12345</span>
+                            <span class="order-status">✓ Entregue</span>
+                        </div>
+                        <div class="order-details">
+                            <p><strong>Data:</strong> 15 de junho de 2026</p>
+                            <p><strong>Total:</strong> R$ 189,80</p>
+                            <p><strong>Itens:</strong> 2 produtos</p>
+                        </div>
+                        <a href="#" class="btn btn-small">Ver Detalhes</a>
+                    </div>
+
+                    <div class="order-card">
+                        <div class="order-header">
+                            <span class="order-number">Pedido #12344</span>
+                            <span class="order-status">📦 Enviado</span>
+                        </div>
+                        <div class="order-details">
+                            <p><strong>Data:</strong> 10 de junho de 2026</p>
+                            <p><strong>Total:</strong> R$ 249,90</p>
+                            <p><strong>Itens:</strong> 3 produtos</p>
+                        </div>
+                        <a href="#" class="btn btn-small">Rastrear</a>
+                    </div>
+
+                    <div class="order-card">
+                        <div class="order-header">
+                            <span class="order-number">Pedido #12343</span>
+                            <span class="order-status">✓ Entregue</span>
+                        </div>
+                        <div class="order-details">
+                            <p><strong>Data:</strong> 01 de junho de 2026</p>
+                            <p><strong>Total:</strong> R$ 159,80</p>
+                            <p><strong>Itens:</strong> 2 produtos</p>
+                        </div>
+                        <a href="#" class="btn btn-small">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Lunéa</h4>
+                    <p>Cuidado com a pele que respeita sua natureza. Produtos premium para uma beleza autêntica.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="quem-somos.html">Quem Somos</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Atendimento</h4>
+                    <ul>
+                        <li>📞 (11) 9999-9999</li>
+                        <li>✉️ contato@lunea.com</li>
+                        <li>📍 São Paulo, SP</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Receba dicas e ofertas exclusivas.</p>
+                    <form>
+                        <input type="email" placeholder="Seu email" required>
+                        <button type="submit" class="btn btn-small">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lunéa. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .page-header {
+            padding: 48px 0;
+            background: linear-gradient(135deg, rgba(212, 165, 165, 0.1) 0%, rgba(107, 76, 122, 0.1) 100%);
+            text-align: center;
+        }
+
+        .page-header h1 {
+            margin-bottom: 16px;
+        }
+
+        .page-header p {
+            color: var(--text-light);
+        }
+
+        .cart-section {
+            padding: 64px 0;
+        }
+
+        .cart-layout {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 32px;
+        }
+
+        .cart-items h2 {
+            margin-bottom: 24px;
+        }
+
+        .cart-item {
+            display: grid;
+            grid-template-columns: 100px 1fr auto auto;
+            gap: 16px;
+            align-items: center;
+            padding: 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin-bottom: 16px;
+            background: white;
+        }
+
+        .item-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        .item-details h3 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .item-sku {
+            font-size: 0.75rem;
+            color: var(--text-light);
+        }
+
+        .item-price {
+            font-weight: 600;
+            color: var(--primary);
+            margin-top: 4px;
+        }
+
+        .item-quantity {
+            display: grid;
+            grid-template-columns: auto auto;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .item-quantity input {
+            width: 50px;
+            padding: 6px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+        }
+
+        .item-total {
+            text-align: right;
+        }
+
+        .total-price {
+            font-weight: 700;
+            font-size: 1.125rem;
+            margin-bottom: 8px;
+        }
+
+        .remove-btn {
+            background: transparent;
+            color: #ef4444;
+            border: 1px solid #ef4444;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .remove-btn:hover {
+            background: #ef4444;
+            color: white;
+        }
+
+        .continue-shopping {
+            text-align: center;
+            margin-top: 24px;
+        }
+
+        .cart-summary {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .cart-summary h2 {
+            font-size: 1.25rem;
+            margin-bottom: 24px;
+        }
+
+        .summary-item {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.875rem;
+        }
+
+        .summary-item span:last-child {
+            font-weight: 600;
+        }
+
+        .coupon-section {
+            margin: 24px 0;
+            padding: 16px;
+            background: rgba(212, 165, 165, 0.1);
+            border-radius: 8px;
+        }
+
+        .coupon-section h3 {
+            font-size: 0.875rem;
+            margin-bottom: 12px;
+        }
+
+        .coupon-form {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .coupon-form input {
+            padding: 8px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            font-size: 0.875rem;
+        }
+
+        .coupon-hint {
+            font-size: 0.75rem;
+            color: var(--text-light);
+        }
+
+        .summary-total {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 16px;
+            padding: 16px 0;
+            border-top: 2px solid var(--primary);
+            border-bottom: 2px solid var(--primary);
+            font-weight: 700;
+            font-size: 1.125rem;
+            margin-bottom: 16px;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            margin-bottom: 24px;
+        }
+
+        .payment-methods {
+            border-top: 1px solid var(--border);
+            padding-top: 16px;
+        }
+
+        .payment-methods h3 {
+            font-size: 0.875rem;
+            margin-bottom: 12px;
+        }
+
+        .methods-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 8px;
+        }
+
+        .method {
+            padding: 8px;
+            background: rgba(212, 165, 165, 0.1);
+            border-radius: 4px;
+            font-size: 0.875rem;
+            text-align: center;
+        }
+
+        .order-history {
+            padding: 64px 0;
+            background: rgba(245, 245, 245, 0.5);
+        }
+
+        .order-history h2 {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .orders-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .order-card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .order-header {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .order-number {
+            font-weight: 700;
+        }
+
+        .order-status {
+            font-size: 0.875rem;
+            color: #22c55e;
+        }
+
+        .order-details {
+            margin-bottom: 16px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 8px;
+        }
+
+        .order-details p {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        @media (max-width: 768px) {
+            .cart-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .cart-item {
+                grid-template-columns: 80px 1fr;
+                gap: 12px;
+            }
+
+            .item-quantity,
+            .item-total {
+                grid-column: 1 / -1;
+            }
+
+            .cart-summary {
+                position: static;
+            }
+        }
+    </style>
+</body>
+</html>
